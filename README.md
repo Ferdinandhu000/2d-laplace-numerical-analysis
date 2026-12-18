@@ -5,7 +5,7 @@ MATLAB implementation for solving the 2D 5-point discrete Laplace system $Au = b
 ## Directory Structure
 
 ```text
-Matlab_code/
+/
 ├── main.m                    # End-to-end verification, benchmarks, and figure export
 ├── build_laplace_2d.m        # Sparse Kronecker-sum matrix assembly A = I⊗T + T⊗I
 ├── solve_cholesky.m          # Natural-ordering sparse Cholesky (A = L*L')
@@ -21,7 +21,7 @@ Matlab_code/
 
 ## Quick Start
 
-From MATLAB, change directory to `Matlab_code/` and run:
+From MATLAB, open the repository root folder and run:
 
 ```matlab
 main
