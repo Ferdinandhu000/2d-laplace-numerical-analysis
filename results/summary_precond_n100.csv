@@ -1,0 +1,4 @@
+configuration,iter,setup_ms,solve_ms,total_ms,err_vs_chol
+CG (Unpreconditioned),187,0,8.3485,8.3485,6.49195638179601e-11
+PCG (Diagonal),187,0.0769,18.439,18.5129,6.49195638179601e-11
+PCG (IC(0)),79,0.2523,16.0081,16.2604,1.10989475885038e-10
